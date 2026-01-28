@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniSpot - Πλήρης Εργασία</title>
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 900px;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        h1 { color: #2c3e50; text-align: center; border-bottom: 3px solid #3498db; padding-bottom: 10px; margin-bottom: 30px; }
+        h2 { color: #ffffff; background: #3498db; padding: 12px; border-radius: 5px; margin-top: 40px; font-size: 1.4em; }
+        h3 { color: #2980b9; border-left: 5px solid #3498db; padding-left: 10px; margin-top: 25px; }
+
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { text-align: left; padding: 12px; border: 1px solid #dee2e6; }
+        th { background-color: #f8f9fa; color: #333; }
+
+        .math-block {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            font-family: 'Courier New', monospace;
+            margin: 15px 0;
+            white-space: pre;
+            overflow-x: auto;
+        }
+
+        .code-box {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 5px;
+        }
+
+        .highlight { color: #3498db; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>UniSpot: Βρες χώρο να διαβάσεις!</h1>
+
+    <h2>Θέμα 2 & 4: Ομαδικό Προφίλ & Ιδέα</h2>
+    <table>
+        <tr>
+            <th>Ιδιότητα</th>
+            <th>Αριθμός Μητρώου (ΑΜ)</th>
+        </tr>
+        <tr><td>Φοιτητής 1</td><td>8220151</td></tr>
+        <tr><td>Φοιτητής 2</td><td>8220104</td></tr>
+    </table>
+
+    <h3>Περιγραφή Ιδέας</h3>
+    <p><b>Το Πρόβλημα:</b> Οι φοιτητές δυσκολεύονται να βρουν ελεύθερες αίθουσες για μελέτη ή εργασίες στα κενά τους, χάνοντας χρόνο ψάχνοντας από όροφο σε όροφο.</p>
+    <p><b>Η Λύση:</b> Η εφαρμογή <span class="highlight">UniSpot</span> ενημερώνει σε πραγματικό χρόνο για τη διαθεσιμότητα αιθουσών και θέσεων στο αναγνωστήριο βάσει του προγράμματος σπουδών.</p>
+    <p><b>Σε ποιους απευθύνεται:</b> Η εφαρμογή απευθύνεται αποκλειστικά στους <b>φοιτητές και τις φοιτήτριες του Οικονομικού Πανεπιστημίου Αθηνών (ΟΠΑ)</b> που περνούν χρόνο στη σχολή και αναζητούν χώρο μελέτης.</p>
+
+    <h2>Θέμα 1: Ψηφιακά Συστήματα (Φοιτητής 1 - 8220151)</h2>
+    <h3>1.1 Πράξεις Δυαδικών</h3>
+    <div class="math-block">
+Πρόσθεση: 151 (10010111) + 60 (00111100) = 211 (11010011)
+Αφαίρεση: 250 (11111010) - 100 (01100100) = 150 (10010110)
+    </div>
+    <h3>1.2 Λογικό Κύκλωμα</h3>
+    <p>Συνάρτηση: F(A, B, C) = (A * B) + (B * C')</p>
+    <img src="circuit1.png" alt="Κύκλωμα Φοιτητή 1">
+
+    <h2>Θέμα 1: Ψηφιακά Συστήματα (Φοιτητής 2 - 8220104)</h2>
+    <h3>1.1 Πράξεις Δυαδικών</h3>
+    <div class="math-block">
+Πρόσθεση: 104 (01101000) + 45 (00101101) = 149 (10010101)
+Αφαίρεση: 600 (1001011000) - 200 (0011001000) = 400 (0110010000)
+    </div>
+    <h3>1.2 Λογικό Κύκλωμα</h3>
+    <p>Συνάρτηση: G(X, Y, Z) = (X' * Y) + (X * Z)</p>
+    <img src="circuit2.png" alt="Κύκλωμα Φοιτητή 2">
+
+    <h2>Θέμα 3: Προγραμματισμός (Java)</h2>
+    <div class="code-box">
+<pre>
+public class Main {
+  public static void main(String[] args) {
+    System.out.println("Δεκαδικό\tΔυαδικό");
+    System.out.println("--------\t-------");
+    for (int i = 0; i < 10; i++) {
+      String binary = Integer.toBinaryString(i);
+      System.out.println(i + "\t\t" + binary);
+    }
+  }
+}
+</pre>
+    </div>
+</div>
+
+<div style="text-align: center; color: #7f8c8d; font-size: 0.8em; margin-bottom: 30px;">
+    Εισαγωγή στην Πληροφορική | ΟΠΑ 2024
+</div>
+
+</body>
+</html>
